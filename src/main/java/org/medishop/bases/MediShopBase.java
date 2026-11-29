@@ -19,7 +19,7 @@ public class MediShopBase {
 	private static final Logger LOGGER = LogManager.getLogger(MediShopBase.class);
 	private Properties properties;
 	private FileInputStream fileInputStream;
-	private WebDriver driver;
+	public WebDriver driver;
 	private Properties getPropertiesData(String fileString) {
 		properties = new Properties();
 		try {
@@ -38,7 +38,7 @@ public class MediShopBase {
 		}
 		return properties;
 	}
-	private WebDriver optbrowser(String fileString) {
+	public WebDriver optbrowser(String fileString) {
 		if (getPropertiesData(fileString).getProperty("browser").toLowerCase().equals("chrome")) {
 			driver = new ChromeDriver();
 			LOGGER.info("Chrome Driver Activated");
@@ -55,14 +55,7 @@ public class MediShopBase {
 			System.err.println("Please check properly!");
 		}
 		driver.get(getPropertiesData(fileString).getProperty("url")+"MediShopWebApp/login.html");
-		LOGGER.info(driver.getCurrentUrl()+"Loaded Successfully!");
 		return  driver;
 	}
 
-	@Test
-	public void testName() throws Exception {
-		LOGGER.info("Hellos");
-		LOGGER.info("Fetched URL:"+getPropertiesData("one").getProperty("url"));
-		optbrowser("one");
-	}
 }

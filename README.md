@@ -220,7 +220,7 @@ Test Engineer | Selenium Java | TestNG | Playwright | Automation Testing
 Passionate about software testing, automation framework development, and sharing practical knowledge with the QA community.
 
 - 💻 GitHub: [KakaraSasikiran](https://github.com/KakaraSasikiran)
-- 🔗 LinkedIn: [Connect with me](https://www.linkedin.com/in/kakara-sasikiran/)
+- 🔗 LinkedIn: [Connect with me](www.linkedin.com/in/sasikirankakara)
 
 ---
 

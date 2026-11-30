@@ -7,6 +7,8 @@ import java.util.Properties;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
+import org.medishop.commons.Commons;
+import org.medishop.pages.MedishopLogin;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.bidi.log.LogLevel;
 import org.openqa.selenium.chrome.ChromeDriver;
@@ -20,14 +22,16 @@ public class MediShopBase {
 	private Properties properties;
 	private FileInputStream fileInputStream;
 	public WebDriver driver;
+	public MedishopLogin login;
+
 	private Properties getPropertiesData(String fileString) {
 		properties = new Properties();
 		try {
 			fileInputStream = new FileInputStream(
-					System.getProperty("user.dir") + "/resources/"+fileString+".properties");
+					System.getProperty("user.dir") + "/resources/" + fileString + ".properties");
 			try {
 				properties.load(fileInputStream);
-				LOGGER.info(fileString+"Property File Loaded!");
+				LOGGER.info(fileString + "Property File Loaded!");
 			} catch (IOException e) {
 				// TODO Auto-generated catch block
 				e.printStackTrace();
@@ -38,24 +42,28 @@ public class MediShopBase {
 		}
 		return properties;
 	}
+
+	public WebDriver commondDrivers(WebDriver driver) {
+		login = new MedishopLogin(driver);
+		return driver;
+	}
+
 	public WebDriver optbrowser(String fileString) {
 		if (getPropertiesData(fileString).getProperty("browser").toLowerCase().equals("chrome")) {
 			driver = new ChromeDriver();
 			LOGGER.info("Chrome Driver Activated");
-		}
-		else if(getPropertiesData(fileString).getProperty("browser").toLowerCase().equals("firefox")) {
+		} else if (getPropertiesData(fileString).getProperty("browser").toLowerCase().equals("firefox")) {
 			driver = new FirefoxDriver();
 			LOGGER.info("Firefoxs Driver Activated");
-		}
-		else if(getPropertiesData(fileString).getProperty("browser").toLowerCase().equals("edge")) {
+		} else if (getPropertiesData(fileString).getProperty("browser").toLowerCase().equals("edge")) {
 			driver = new EdgeDriver();
 			LOGGER.info("Edge Driver Activated");
-		}
-		else {
+		} else {
 			System.err.println("Please check properly!");
 		}
-		driver.get(getPropertiesData(fileString).getProperty("url")+"MediShopWebApp/login.html");
-		return  driver;
+		driver.get(getPropertiesData(fileString).getProperty("url") + "MediShopWebApp/login.html");
+		commondDrivers(driver);
+		return driver;
 	}
 
 }

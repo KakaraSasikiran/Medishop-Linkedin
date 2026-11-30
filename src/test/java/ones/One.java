@@ -5,16 +5,22 @@ import org.testng.annotations.Test;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.medishop.bases.MediShopBase;
+import org.medishop.commons.Commons;
+import org.openqa.selenium.WebDriver;
 
 public class One extends MediShopBase {
 
+
 	private static final Logger LOGGER = LogManager.getLogger(One.class);
+
 	@BeforeSuite
 	public void inits() {
 		optbrowser("one");
 	}
+
 	@Test
 	public void testName() throws Exception {
-		LOGGER.info(driver.getCurrentUrl()+" Successfully Loaded!");
+		LOGGER.info(driver.getCurrentUrl() + " Successfully Loaded!");
+		login.fillTheForm();
 	}
 }

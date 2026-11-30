@@ -12,9 +12,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 public class MedishopLogin extends Commons {
 
 	public MedishopLogin(WebDriver driver) {
-		this.driver = driver;
-		PageFactory.initElements(driver, this);
-		this.wait = new WebDriverWait(driver, Duration.ofSeconds(5000));
+		super(driver);
 	}
 	
 	@FindBy(css ="input#email_id")
@@ -51,7 +49,19 @@ public class MedishopLogin extends Commons {
 		LOGGER.warn("Sign In Button Activated");
 		LOGGER.warn("Logged In  Successfully");
 	}
-	
+	public void perform_Login(String email,String passcode) {
+		email_address.sendKeys(email);
+		password.sendKeys(passcode);
+		remember_me.click();
+		signIn_button.click();
+		LOGGER.warn("Logged In  Successfully");
+	}
+	public void forgot_password(String emailId) {
+		forgot_password.click();
+		account_email.sendKeys(emailId);
+		send_reset_link.click();
+		
+	}
 	
 	
 	

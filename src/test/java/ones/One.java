@@ -21,6 +21,8 @@ public class One extends MediShopBase {
 	@Test
 	public void testName() throws Exception {
 		LOGGER.info(driver.getCurrentUrl() + " Successfully Loaded!");
-		login.fillTheForm();
+//		login.fillTheForm();
+//		login.perform_Login("trainer@way2automation.com","way2automation");
+		login.forgot_password("Hellos@gmail.com");
 	}
 }

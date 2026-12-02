@@ -1,17 +1,147 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="1" passed="0" failed="0" skipped="1">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-11-30T23:21:06 IST" name="Default suite" finished-at="2026-11-30T23:21:06 IST" duration-ms="182">
+  <suite started-at="2026-12-02T08:49:15 IST" name="Default suite" finished-at="2026-12-02T08:49:15 IST" duration-ms="26">
     <groups>
     </groups>
-    <test started-at="2026-11-30T23:21:06 IST" name="Default test" finished-at="2026-11-30T23:21:06 IST" duration-ms="182">
+    <test started-at="2026-12-02T08:49:15 IST" name="Default test" finished-at="2026-12-02T08:49:15 IST" duration-ms="26">
       <class name="ones.One">
-        <test-method is-config="true" signature="inits()[pri:0, instance:ones.One@69f1a286]" started-at="2026-11-30T23:21:05 IST" name="inits" finished-at="2026-11-30T23:21:06 IST" duration-ms="1106" status="PASS">
+        <test-method is-config="true" signature="inits()[pri:0, instance:ones.One@3697186]" started-at="2026-12-02T08:49:10 IST" name="inits" finished-at="2026-12-02T08:49:15 IST" duration-ms="5769" status="FAIL">
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. Cannot run program "C:\Users\Sasikiran Kakara\.cache\selenium\chromedriver\win64\159.0.8154.33\chromedriver.exe": CreateProcess error=4551, An Application Control policy has blocked this file 
+Host info: host: 'SASIKIRANKAKARA', ip: '192.168.0.3'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '27'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, newSession {capabilities=[Capabilities {browserName: chrome, goog:chromeOptions: {args: [], binary: C:\Program Files\Google\Chr..., extensions: []}}]}]
+Capabilities {browserName: chrome, goog:chromeOptions: {args: [], binary: C:\Program Files\Google\Chr..., extensions: []}}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. Cannot run program "C:\Users\Sasikiran Kakara\.cache\selenium\chromedriver\win64\159.0.8154.33\chromedriver.exe": CreateProcess error=4551, An Application Control policy has blocked this file 
+Host info: host: 'SASIKIRANKAKARA', ip: '192.168.0.3'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '27'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, newSession {capabilities=[Capabilities {browserName: chrome, goog:chromeOptions: {args: [], binary: C:\Program Files\Google\Chr..., extensions: []}}]}]
+Capabilities {browserName: chrome, goog:chromeOptions: {args: [], binary: C:\Program Files\Google\Chr..., extensions: []}}
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:726)
+at org.openqa.selenium.remote.RemoteWebDriver.startSession(RemoteWebDriver.java:311)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:231)
+at org.openqa.selenium.chromium.ChromiumDriver.<init>(ChromiumDriver.java:108)
+at org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:92)
+at org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:87)
+at org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:51)
+at org.medishop.bases.MediShopBase.optbrowser(MediShopBase.java:53)
+at ones.One.inits(One.java:25)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:583)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.io.UncheckedIOException: java.io.IOException: Cannot run program "C:\Users\Sasikiran Kakara\.cache\selenium\chromedriver\win64\159.0.8154.33\chromedriver.exe": CreateProcess error=4551, An Application Control policy has blocked this file
+at org.openqa.selenium.os.ExternalProcess$Builder.start(ExternalProcess.java:203)
+at org.openqa.selenium.remote.service.DriverService.start(DriverService.java:212)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:118)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+... 26 more
+Caused by: java.io.IOException: Cannot run program "C:\Users\Sasikiran Kakara\.cache\selenium\chromedriver\win64\159.0.8154.33\chromedriver.exe": CreateProcess error=4551, An Application Control policy has blocked this file
+at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1118)
+at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1052)
+at org.openqa.selenium.os.ExternalProcess$Builder.start(ExternalProcess.java:201)
+... 29 more
+Caused by: java.io.IOException: CreateProcess error=4551, An Application Control policy has blocked this file
+at java.base/java.lang.ProcessImpl.create(Native Method)
+at java.base/java.lang.ProcessImpl.<init>(ProcessImpl.java:488)
+at java.base/java.lang.ProcessImpl.start(ProcessImpl.java:158)
+at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1084)
+... 31 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- inits -->
-        <test-method signature="testName()[pri:0, instance:ones.One@69f1a286]" started-at="2026-11-30T23:21:06 IST" name="testName" finished-at="2026-11-30T23:21:06 IST" duration-ms="153" status="PASS">
+        <test-method signature="testName()[pri:0, instance:ones.One@3697186]" started-at="2026-12-02T08:49:15 IST" name="testName" finished-at="2026-12-02T08:49:15 IST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. Cannot run program "C:\Users\Sasikiran Kakara\.cache\selenium\chromedriver\win64\159.0.8154.33\chromedriver.exe": CreateProcess error=4551, An Application Control policy has blocked this file 
+Host info: host: 'SASIKIRANKAKARA', ip: '192.168.0.3'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '27'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, newSession {capabilities=[Capabilities {browserName: chrome, goog:chromeOptions: {args: [], binary: C:\Program Files\Google\Chr..., extensions: []}}]}]
+Capabilities {browserName: chrome, goog:chromeOptions: {args: [], binary: C:\Program Files\Google\Chr..., extensions: []}}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Possible causes are invalid address of the remote server or browser start-up failure. Cannot run program "C:\Users\Sasikiran Kakara\.cache\selenium\chromedriver\win64\159.0.8154.33\chromedriver.exe": CreateProcess error=4551, An Application Control policy has blocked this file 
+Host info: host: 'SASIKIRANKAKARA', ip: '192.168.0.3'
+Build info: version: '4.54.0', revision: 'f37502c'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '27'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, newSession {capabilities=[Capabilities {browserName: chrome, goog:chromeOptions: {args: [], binary: C:\Program Files\Google\Chr..., extensions: []}}]}]
+Capabilities {browserName: chrome, goog:chromeOptions: {args: [], binary: C:\Program Files\Google\Chr..., extensions: []}}
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:726)
+at org.openqa.selenium.remote.RemoteWebDriver.startSession(RemoteWebDriver.java:311)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:261)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:231)
+at org.openqa.selenium.chromium.ChromiumDriver.<init>(ChromiumDriver.java:108)
+at org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:92)
+at org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:87)
+at org.openqa.selenium.chrome.ChromeDriver.<init>(ChromeDriver.java:51)
+at org.medishop.bases.MediShopBase.optbrowser(MediShopBase.java:53)
+at ones.One.inits(One.java:25)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:583)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.io.UncheckedIOException: java.io.IOException: Cannot run program "C:\Users\Sasikiran Kakara\.cache\selenium\chromedriver\win64\159.0.8154.33\chromedriver.exe": CreateProcess error=4551, An Application Control policy has blocked this file
+at org.openqa.selenium.os.ExternalProcess$Builder.start(ExternalProcess.java:203)
+at org.openqa.selenium.remote.service.DriverService.start(DriverService.java:212)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:118)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+... 26 more
+Caused by: java.io.IOException: Cannot run program "C:\Users\Sasikiran Kakara\.cache\selenium\chromedriver\win64\159.0.8154.33\chromedriver.exe": CreateProcess error=4551, An Application Control policy has blocked this file
+at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1118)
+at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1052)
+at org.openqa.selenium.os.ExternalProcess$Builder.start(ExternalProcess.java:201)
+... 29 more
+Caused by: java.io.IOException: CreateProcess error=4551, An Application Control policy has blocked this file
+at java.base/java.lang.ProcessImpl.create(Native Method)
+at java.base/java.lang.ProcessImpl.<init>(ProcessImpl.java:488)
+at java.base/java.lang.ProcessImpl.start(ProcessImpl.java:158)
+at java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1084)
+... 31 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testName -->
